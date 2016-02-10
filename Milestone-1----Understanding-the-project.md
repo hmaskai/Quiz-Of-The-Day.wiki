@@ -30,3 +30,17 @@ In the system, each student can see his own progress and the overall progress of
 - His progress in the current quiz vs overall progress of all other students. 
 - His progress based on the topics covered in all quizzes till now. (Poor, Average, Best)
 - Notes written by all students who have written notes after attempting that quiz.
+
+#### Recommendation:
+Recommendation will be based on the following three areas:
+1) Learning resources: Material or books that have been already crawled and indexed
+2) Domain Ontology : Covered concepts, Difficulty level
+3) User model: Student's competency level, learning objective or preference	
+
+We have decided to include following recommendations:
+1) Recommended readings from the given learning resources based on student's performance
+2) Recommended problems on similar or higher difficulty based user's preference  
+3) Recommended prerequisites for given quiz if user has not given previous quizzes 
+4) Recommend readings based on similar users.
+
+Since we are using limited learning resources, we will be focusing on implementing closed corpus adaptive recommendation system
