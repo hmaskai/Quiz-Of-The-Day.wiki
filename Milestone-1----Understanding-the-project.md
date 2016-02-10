@@ -14,7 +14,7 @@ The main portal for Quiz of the Day application will be built as a Restful API s
 
 -------------------------------------------------------------------------------------------------------------------------
 
-#### Data Crawling and Indexing:
+#### Data Crawling & Indexing:
 The tasks identified till now are
 -	Deciding the source of data. Eg. (OCA/OCP Java SE 7 Programmer I & II Study Guide)
 -	Crawling the data from the source and storing it in the system.
