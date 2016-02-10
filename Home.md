@@ -21,7 +21,7 @@
 
 
 ##### Questions for the professor:
--Should the quiz be adaptive(For eg if a student is not able to answer a particular topic like arrays then again give him     a quiz on Arrays)
+- Should the quiz be adaptive(For eg if a student is not able to answer a particular topic like arrays then again give him     a quiz on Arrays)
 
 
 ##### Roles and responsibility:
