@@ -12,3 +12,11 @@ We have started to gather reference materials for each of the above modules.
 
 The main portal for Quiz of the Day application will be built as a Restful API so the users have the freedom to solve the quiz via mail or via visiting the portal. We have decided to separate the front end from the back end, so that front end developers and backend developers can work independently. Data Visualization is important part of this application, thus allowing front-end developers to show various patterns independent of the backend code is necessary. The modularity of the architecture is also advantageous as we can crawl the user data asynchronously when user uses the application and provide recommendations. Final advantage of this architecture is one failing model won’t cause failure of the whole system as the modules are separated.
 
+-------------------------------------------------------------------------------------------------------------------------
+
+Data Crawling and Indexing: The tasks identified till now are
+a.	Deciding the source of data. Eg. (OCA/OCP Java SE 7 Programmer I & II Study Guide)
+b.	Crawling the data from the source and storing it in the system.
+c.	Identifying tags for the content to link it with the questions for providing recommendation.
+d.	Crawling the questions provided by the professor and identifying tags for it.
+e.	Indexing the data for performance optimization.
