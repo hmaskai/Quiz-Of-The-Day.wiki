@@ -1,8 +1,3 @@
-Write here
-
-The main portal for Quiz of the Day application will be built as a Restful API so the users have the freedom to solve the quiz via mail or via visiting the portal. We have decided to separate the front end from the back end, so that front end developers and backend developers can work independently. Data Visualization is important part of this application, thus allowing front end developers to show various patterns independent of the backend code is necessary. This is also advantageous as we can crawl the user data asynchronously when user uses the application and provide recommendations. Final advantage of this architecture is one failing model won’t cause failure of the whole system as the modules are separated.
-
-----------------------------------
 Quiz of the day:
 Our team has chosen to implement the project “Quiz of the day”. In the project, everyday professor asks quiz to all enrolled students. Based on the response of student and its previous performance in the system, recommendations, feedbacks and other students’ performance graphs would be displayed to him. Project has been divided into modules. The modules are as follows:
 1.	UI design
@@ -12,3 +7,8 @@ Our team has chosen to implement the project “Quiz of the day”. In the proje
 5.	Generating recommendations and statistic visualization 
 6.	Backend design
 We have started to gather reference materials for each of the above modules.
+
+--------------------------------------------------------------------------------------------------------------------------
+
+The main portal for Quiz of the Day application will be built as a Restful API so the users have the freedom to solve the quiz via mail or via visiting the portal. We have decided to separate the front end from the back end, so that front end developers and backend developers can work independently. Data Visualization is important part of this application, thus allowing front end developers to show various patterns independent of the backend code is necessary. This is also advantageous as we can crawl the user data asynchronously when user uses the application and provide recommendations. Final advantage of this architecture is one failing model won’t cause failure of the whole system as the modules are separated.
+
