@@ -21,3 +21,11 @@ The tasks identified till now are
 -	Identifying tags for the content to link it with the questions for providing recommendation.
 -	Crawling the questions provided by the professor and identifying tags for it.
 -	Indexing the data for performance optimization.
+
+------------------------------------------------------------------------------------------------------------
+Data visualization:
+In the system, each student can see his own progress and the overall progress of all students taking that quiz. Students own progress can be seen in various forms, 
+1. His progress in the course based on all quizzes given by him till date (Quiz1, Quiz2, Quiz3…) 
+2. His progress in the current quiz vs overall progress of all other students. 
+3. His progress based on the topics covered in all quizzes till now. (Poor, Average, Best)
+4. Notes written by all students who have written notes after attempting that quiz.
