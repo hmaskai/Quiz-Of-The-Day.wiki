@@ -1,4 +1,3 @@
-#Quiz-Of-The-Day Wiki!
 ######*Documentation for the project should be done here*
 
 ##### Student User Stories:
